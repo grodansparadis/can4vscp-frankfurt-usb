@@ -1,6 +1,6 @@
 <h1>Frankfurt USB</h1>
 
-<img src="http://vscp.org/images/logo.png" />
+<img src="./logo.png" />
 
 Buffered and isolated interface for CAN4VSCP
 
