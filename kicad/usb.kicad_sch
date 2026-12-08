@@ -3837,7 +3837,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k1_0603_100mW_1%_E24_Chip-Resistor"
+		(property "Value" "5K1"
 			(at 121.5644 107.9246 90)
 			(hide yes)
 			(show_name no)
@@ -4188,7 +4188,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "5k1_0603_100mW_1%_E24_Chip-Resistor"
+		(property "Value" "5K1"
 			(at 130.4544 107.9246 90)
 			(hide yes)
 			(show_name no)

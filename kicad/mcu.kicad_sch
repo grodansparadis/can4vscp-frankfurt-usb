@@ -7091,7 +7091,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal_GND24"
+		(property "Value" "8MHz"
 			(at 142.24 98.9908 0)
 			(show_name no)
 			(do_not_autoplace no)
