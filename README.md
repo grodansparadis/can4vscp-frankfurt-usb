@@ -4,8 +4,7 @@
 
 Buffered and isolated interface for CAN4VSCP
 
-Frankurt USB is a high speed USB interface to the CAN4VSCP bus. It is not available inte 
-<a href="http://www.frogshop.se">FrogShop</a> at the moment but will probably be available this year.
+Frankurt USB is a high speed USB interface to the CAN4VSCP bus.
 
 It is planned in two versions. One for DIN montage/wall mountage as the rest of the CAN4VSCP modules and
 one version that is boxed.

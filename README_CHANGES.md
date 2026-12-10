@@ -7,6 +7,7 @@ tagged, rename **Unreleased** to the version and date, and start a new
 
 ## Unreleased
 
+- Documentation: replaced dead links
 - Replaced the external README logo with a locally included, attributed VSCP logo.
 - Fixed 3D models (829d3ed)
 
