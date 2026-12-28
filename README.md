@@ -2,6 +2,8 @@
 
 <img src="./logo.png" />
 
+**Documentation:** <https://docs.vscp.org/>
+
 Buffered and isolated interface for CAN4VSCP
 
 Frankurt USB is a high speed USB interface to the CAN4VSCP bus.
